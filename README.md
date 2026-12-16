@@ -11,7 +11,7 @@ Agent skills (a folder with a `SKILL.md`) now work in Claude Code, Codex and oth
 - **Leaked secrets**: AWS, GitHub, Anthropic, OpenAI and Slack tokens, private keys, bundled `.env` files
 - **Bloat**: a `SKILL.md` body over 500 lines, files over 5 MB, shell scripts without a shebang
 
-Zero dependencies, Python 3.9+.
+Zero dependencies, Python 3.10+.
 
 ## Install
 

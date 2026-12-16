@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Lint Agent Skills (SKILL.md folders) for Claude Code, Codex and other agents"
 readme = "README.md"
 license = "MIT"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 authors = [{ name = "QyrkOguz" }]
 keywords = ["agent-skills", "claude-code", "codex", "linter", "llm", "skill"]
 classifiers = ["Programming Language :: Python :: 3", "Topic :: Software Development :: Quality Assurance"]
